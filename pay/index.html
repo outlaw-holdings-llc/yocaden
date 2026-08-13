@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pay Rent — Cash App, PayPal, Zelle, Apple Cash | Yo Caden</title>
+<meta name="description" content="Current tenants: pay your rent to Caden by Cash App, PayPal, Zelle, or Apple Cash. No fees — send the exact amount and include your name.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://yocaden.com/pay/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+
+<div class="promo">💳 Pay rent — <b>no fees, any method below</b></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">YO<span class="mark">·</span>CADEN</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="/rooms/">The Room</a><a href="/stay/">Short Stays</a><a href="/pay/" class="on">Pay Rent</a><a href="/house-rules/">House Rules</a><a href="/apply/">Inquire</a>
+    </nav>
+    <button class="burger" onclick="toggleNav()" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:24px">
+  <div class="wrap">
+    <p class="eyebrow">Current tenants</p>
+    <h1>Pay your rent</h1>
+    <p class="lead">Pick whichever is easiest. Every option below is free — Caden covers any fees. Send the <b>exact rent amount</b> and put <b>your name + room</b> in the note.</p>
+  </div>
+</section>
+
+<section style="padding-top:6px">
+  <div class="wrap">
+    <div class="pay-grid">
+
+      <div class="pay">
+        <div class="pay-head"><img class="pay-logo" src="/assets/img/cashapp.svg" alt="Cash App logo"><span class="name">Cash App</span></div>
+        <div class="handle">$thecadenoutlaw</div>
+        <div class="how">Tap the button, or search the cashtag in your Cash App.</div>
+        <a class="btn accent" href="https://cash.app/$thecadenoutlaw" target="_blank" rel="noopener">Open Cash App</a>
+      </div>
+
+      <div class="pay">
+        <div class="pay-head"><img class="pay-logo" src="/assets/img/paypal.svg" alt="PayPal logo"><span class="name">PayPal</span></div>
+        <div class="handle">@cadenoutlaw</div>
+        <div class="how">Send as “Friends &amp; Family” so there are no fees.</div>
+        <a class="btn accent" href="https://paypal.me/cadenoutlaw" target="_blank" rel="noopener">Open PayPal</a>
+      </div>
+
+      <div class="pay">
+        <div class="pay-head"><img class="pay-logo" src="/assets/img/zelle.svg" alt="Zelle logo"><span class="name">Zelle</span></div>
+        <div class="handle">Caden Outlaw · (769) 203-1122</div>
+        <div class="how">Scan the QR in your bank app, or send to the number.</div>
+        <img class="qr" src="/assets/img/zelle-qr.png" alt="Zelle QR code for Caden Outlaw">
+        <button class="btn alt" aria-label="Copy Zelle phone number to clipboard" onclick="copyHandle('(769) 203-1122', this)">Copy Number</button>
+      </div>
+
+      <div class="pay">
+        <div class="pay-head"><img class="pay-logo" src="/assets/img/applecash.svg" alt="Apple Cash logo"><span class="name">Apple Cash</span></div>
+        <div class="handle">(769) 203-1122</div>
+        <div class="how">In the Messages app, start a message to the number (or <b>cadenoutlaw12@icloud.com</b>), tap Apple&nbsp;Cash, enter the rent, and send.</div>
+        <button class="btn alt" aria-label="Copy Apple Cash email to clipboard" onclick="copyHandle('cadenoutlaw12@icloud.com', this)">Copy Email</button>
+      </div>
+
+    </div>
+
+    <div class="note">
+      <b>Every payment:</b> send the exact rent, add your name + room in the memo, and pay by the due date on your lease. Text Caden at <b>(769) 203-1122</b> once it's sent, or if anything looks off.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fine" style="border:0;padding-top:0">© <span id="yr"></span> Yo Caden · Kathleen, GA 31047 · An Outlaw Holdings property.</p>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

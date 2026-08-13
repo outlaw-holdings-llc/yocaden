@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inquire About a Room | Yo Caden · Kathleen, GA</title>
+<meta name="description" content="Interested in the room? Send Caden a quick inquiry — no application fee, no SSN. Fastest reply by text at (769) 203-1122.">
+<link rel="canonical" href="https://yocaden.com/apply/">
+<meta property="og:title" content="Inquire About the Room · Kathleen, GA">
+<meta property="og:description" content="Ask Caden about the room — no application fee, no SSN. Or apply & screen securely via TurboTenant.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yocaden.com/apply/">
+<meta property="og:site_name" content="Yo Caden">
+<meta property="og:image" content="https://yocaden.com/assets/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://yocaden.com/assets/img/og-card.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+
+<div class="promo">🏡 Private room · Kathleen, GA · <b>$800/mo — utilities included</b></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">YO<span class="mark">·</span>CADEN</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="/rooms/">The Room</a><a href="/stay/">Short Stays</a><a href="/pay/">Pay Rent</a><a href="/house-rules/">House Rules</a><a href="/apply/" class="on">Inquire</a>
+    </nav>
+    <button class="burger" onclick="toggleNav()" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:24px">
+  <div class="wrap">
+    <p class="eyebrow">Inquire</p>
+    <h1>Ask about the room</h1>
+    <p class="lead">Tell Caden a little about you and when you'd want to move in. No application fee, and this form never asks for your SSN — background/credit screening (if any) happens later through a secure service.</p>
+  </div>
+</section>
+
+<section style="padding-top:6px">
+  <div class="wrap">
+    <div class="fastest">⚡ <b>Fastest reply:</b> text Caden at <a href="tel:+17692031122">(769) 203-1122</a> or email <a href="mailto:cadenoutlaw12@icloud.com">cadenoutlaw12@icloud.com</a>.</div>
+
+    <form class="form" id="inquiryForm" autocomplete="on">
+      <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="room" value="">
+
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="phone">Phone (for text)</label>
+      <input id="phone" name="phone" type="tel">
+
+      <label for="movein">Desired move-in date</label>
+      <input id="movein" name="movein" type="date">
+
+      <label for="length">Type of stay</label>
+      <select id="length" name="length">
+        <option value="Long-term (roommate)">Long-term (roommate)</option>
+        <option value="Short-term (furnished)">Short-term (furnished / monthly)</option>
+        <option value="Not sure yet">Not sure yet</option>
+      </select>
+
+      <label for="message">Anything else? (work, pets, questions)</label>
+      <textarea id="message" name="message" placeholder="Tell Caden a bit about you…"></textarea>
+
+      <button class="btn accent" type="submit">Send Inquiry</button>
+      <div class="form-msg" id="formMsg" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="screen">
+      <div class="badge-ic">🔒</div>
+      <div class="txt">
+        <h3>Ready to formally apply?</h3>
+        <p>Apply and run your background + credit check securely through <b>TurboTenant</b> below — TransUnion credit, national criminal, and eviction history. You apply and pay the screening fee directly to TurboTenant, so your SSN never touches this site.</p>
+      </div>
+    </div>
+    <div class="tt-embed">
+      <iframe title="Apply for the room — TurboTenant" src="https://rental.turbotenant.com/embedpropertylist.html#/QmFzaWNVc2VyUHJvZmlsZToxMjI1OTMy" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fine" style="border:0;padding-top:0">© <span id="yr"></span> Yo Caden · Kathleen, GA 31047 · An Outlaw Holdings property. Equal housing opportunity.</p>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>
